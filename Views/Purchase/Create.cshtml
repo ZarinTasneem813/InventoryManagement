@@ -1,0 +1,22 @@
+﻿@model InventoryManagement.Models.PurchaseOrder
+
+<h2>Purchase Product</h2>
+
+<form method="post">
+
+	<label>Product</label>
+	<select name="ProductId">
+
+		@foreach (var p in ViewBag.Products)
+		{
+			<option value="@p.Id">@p.Name</option>
+		}
+
+	</select>
+
+	<label>Quantity</label>
+	<input name="Quantity" />
+
+	<button type="submit">Purchase</button>
+
+</form>

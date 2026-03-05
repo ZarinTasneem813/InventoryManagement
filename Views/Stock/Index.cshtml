@@ -1,0 +1,24 @@
+﻿@model IEnumerable<InventoryManagement.Models.StockTransaction>
+
+<h2>Stock Transactions</h2>
+
+<table border="1">
+
+	<tr>
+		<th>ProductId</th>
+		<th>Quantity</th>
+		<th>Type</th>
+		<th>Date</th>
+	</tr>
+
+	@foreach (var t in Model)
+	{
+		<tr>
+			<td>@t.ProductId</td>
+			<td>@t.Quantity</td>
+			<td>@t.Type</td>
+			<td>@t.Date</td>
+		</tr>
+	}
+
+</table>
